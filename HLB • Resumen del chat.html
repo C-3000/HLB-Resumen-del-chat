@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>HLB • Resumen del chat</title>
+<meta name="claude:search" content="Infografía estadística vertical de un grupo de WhatsApp con estética cinematográfica épica en bronce, dorado envejecido y gris acero. Muestra rankings de mensajes, palabras, letras, media de letras, ficheros, emojis y enlaces por usuario con barras y números monumentales.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Cinzel:wght@500;700;900&family=Oswald:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#0b0a09;--panel:#14110e;--gold:#c9a24d;--bronze:#8a5a2b;--steel:#8d949b;--ink:#e9dfc9;--dim:#7c756a;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*{box-sizing:border-box;margin:0}
+html{background:var(--bg);scroll-padding-top:env(safe-area-inset-top,0px)}
+body{background:radial-gradient(ellipse at 50% 0,#3a2a15 0,#0b0a09 55%) fixed,var(--bg);color:var(--ink);font-family:'Oswald','Arial Narrow',sans-serif;display:flex;justify-content:center}
+.wrap{width:100%;max-width:720px;padding:28px 18px 40px;position:relative}
+.wrap::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(0deg,rgba(255,255,255,.015) 0 1px,transparent 1px 3px);pointer-events:none}
+header{text-align:center;padding:34px 0 30px;border-bottom:1px solid var(--bronze);position:relative}
+header small{font-family:'Cinzel',Georgia,serif;letter-spacing:.5em;color:var(--steel);font-size:12px}
+h1{font-family:'Cinzel',Georgia,serif;font-weight:900;font-size:clamp(40px,11vw,76px);line-height:.95;margin:14px 0 10px;background:linear-gradient(180deg,#f3dc9b,#c9a24d 45%,#6b4421);-webkit-background-clip:text;background-clip:text;color:transparent;text-shadow:0 0 40px rgba(201,162,77,.25)}
+header p{font-family:'Cinzel',Georgia,serif;font-size:13px;letter-spacing:.3em;color:var(--dim)}
+section{margin-top:26px;background:linear-gradient(160deg,#1b1610,var(--panel) 60%);border:1px solid #2c2419;border-left:3px solid var(--c,var(--gold));padding:20px 18px 16px;box-shadow:0 12px 40px #000a,inset 0 0 60px #0008;overflow:hidden}
+.hd{display:flex;justify-content:space-between;align-items:baseline;gap:10px}
+.hd h2{font-family:'Cinzel',Georgia,serif;font-weight:700;font-size:clamp(17px,4.6vw,24px);letter-spacing:.12em;text-transform:uppercase;color:var(--c,var(--gold))}
+.hd span{font-family:'Cinzel',Georgia,serif;color:var(--dim);font-size:13px;letter-spacing:.2em}
+.hero{display:flex;align-items:flex-end;justify-content:space-between;gap:10px;margin:12px 0 14px;border-bottom:1px solid #2c2419;padding-bottom:12px}
+.big{font-family:'Bebas Neue',Impact,sans-serif;font-size:clamp(84px,25vw,150px);line-height:.85;background:linear-gradient(180deg,#f6e3a8,var(--c,var(--gold)) 50%,#4a2e14);-webkit-background-clip:text;background-clip:text;color:transparent;filter:drop-shadow(0 4px 14px #000)}
+.champ{text-align:right}
+.champ b{display:block;font-family:'Bebas Neue',Impact,sans-serif;font-weight:400;font-size:clamp(34px,10vw,56px);letter-spacing:.04em;line-height:1}
+.champ i{font-style:normal;font-size:11px;letter-spacing:.35em;color:var(--steel)}
+.row{display:grid;grid-template-columns:22px 78px 1fr 62px;align-items:center;gap:10px;padding:6px 0}
+.rk{font-family:'Cinzel',Georgia,serif;color:var(--dim);font-size:14px}
+.nm{font-size:16px;letter-spacing:.06em;text-transform:uppercase;overflow:hidden;text-overflow:ellipsis}
+.tr{height:12px;background:#0b0907;border:1px solid #2c2419;position:relative}
+.tr em{position:absolute;inset:0 auto 0 0;background:linear-gradient(90deg,#4a2e14,var(--c,var(--gold)));box-shadow:0 0 12px var(--c,var(--gold))}
+.v{font-family:'Bebas Neue',Impact,sans-serif;font-size:26px;text-align:right;color:var(--ink)}
+.row:first-of-type .nm{color:var(--c,var(--gold))}
+footer{margin-top:28px;text-align:center;font-family:'Cinzel',Georgia,serif;font-size:12px;letter-spacing:.35em;color:var(--dim);border-top:1px solid var(--bronze);padding-top:18px}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header><small>RESUMEN DEL CHAT</small><h1>HLB</h1><p>ESTADÍSTICAS DEL GRUPO DE WHATSAPP</p></header>
+<main id="m"></main>
+<footer>— HASTA LA PRÓXIMA BATALLA —</footer>
+</div>
+<script>
+var S=[
+["I","Mensajes por usuario","#c9a24d",[["Alex",140],["Jime",139],["Walter",70],["Axel",61],["Alan",32]],"MENSAJES"],
+["II","Palabras por usuario","#b8793a",[["Jime",322],["Alex",257],["Axel",196],["Walter",165],["Alan",26]],"PALABRAS"],
+["III","Letras por usuario","#9aa1a8",[["Jime",1361],["Alex",1181],["Axel",909],["Walter",717],["Alan",132]],"LETRAS"],
+["IV","Número medio de letras por mensaje","#c9a24d",[["Axel",15],["Walter",10],["Jime",10],["Alex",8],["Alan",4]],"POR MENSAJE"],
+["V","Ficheros por usuario","#b8793a",[["Alex",47],["Jime",34],["Walter",19],["Alan",11],["Axel",3]],"FICHEROS"],
+["VI","Emojis por usuario","#9aa1a8",[["Axel",3],["Alex",2],["Jime",2]],"EMOJIS"],
+["VII","Enlaces por usuario","#c9a24d",[["Jime",1]],"ENLACES"]
+];
+var h="";
+S.forEach(function(s){
+ var d=s[3],mx=d[0][1];
+ h+='<section style="--c:'+s[2]+'"><div class="hd"><h2>'+s[1]+'</h2><span>'+s[0]+'</span></div>'+
+ '<div class="hero"><div class="big">'+d[0][1]+'</div><div class="champ"><b>'+d[0][0]+'</b><i>№ 1 · '+s[4]+'</i></div></div>';
+ d.forEach(function(r,i){
+  h+='<div class="row"><span class="rk">'+(i+1)+'</span><span class="nm">'+r[0]+'</span><div class="tr"><em style="width:'+(r[1]/mx*100)+'%"></em></div><span class="v">'+r[1]+'</span></div>';
+ });
+ h+='</section>';
+});
+document.getElementById('m').innerHTML=h;
+</script>
+</body>
+</html>
